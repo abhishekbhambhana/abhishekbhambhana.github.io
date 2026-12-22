@@ -27,6 +27,10 @@
 - [LinkedIn](https://linkedin.com/in/abhishek-upwork-growth): recommendations and posts
 - [Book a call](https://cal.com/upgrowthdesk/upwork-growth-discussion-x-ugd)
 
+## Articles
+
+- [How I decide which Upwork jobs to bid on](https://abhishekbhambhana.github.io/how-i-score-upwork-jobs/): four checks (client, budget, intent, fit) with points and an example
+
 ## Open source
 
 - [upwork-job-scorer](https://github.com/abhishekbhambhana/upwork-job-scorer): Python library and CLI that scores Upwork job posts 0 to 100 on client, budget, intent and fit
